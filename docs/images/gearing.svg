@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Helvetica,Arial,sans-serif" role="img"><title>TT-01 gear ratios</title><desc>Bar chart of nine gear ratios from 8.35 to 1 to 5.72 to 1</desc><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect width="860" height="400" rx="10" fill="#f8fafc"/>
+<text x="24" y="34" font-size="20" fill="#0f172a" text-anchor="start" font-weight="700">TT-01 gear ratios</text>
+<text x="24" y="62" font-size="13" fill="#475569" text-anchor="start" font-weight="400">Bigger number: more pull, less top speed. Smaller number: more top speed, hotter motor.</text>
+<text x="170" y="94" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">19T / 61T</text>
+<rect x="182" y="78" width="430.0" height="22" rx="3" fill="#1d4ed8" stroke="none" stroke-width="0"/>
+<text x="622.0" y="94" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">8.35:1   kit gearing</text>
+<text x="170" y="124" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">20T / 61T</text>
+<rect x="182" y="108" width="408.37125748502996" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="600.3712574850299" y="124" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">7.93:1</text>
+<text x="170" y="154" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">21T / 61T</text>
+<rect x="182" y="138" width="388.8023952095808" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="580.8023952095808" y="154" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">7.55:1</text>
+<text x="170" y="184" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">22T / 61T</text>
+<rect x="182" y="168" width="371.2934131736527" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="563.2934131736527" y="184" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">7.21:1</text>
+<text x="170" y="214" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">22T / 58T</text>
+<rect x="182" y="198" width="352.7544910179641" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="544.754491017964" y="214" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.85:1</text>
+<text x="170" y="244" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">23T / 58T</text>
+<rect x="182" y="228" width="337.8203592814371" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="529.820359281437" y="244" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.56:1</text>
+<text x="170" y="274" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">24T / 58T</text>
+<rect x="182" y="258" width="323.40119760479047" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="515.4011976047905" y="274" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.28:1</text>
+<text x="170" y="304" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">25T / 58T</text>
+<rect x="182" y="288" width="310.52694610778445" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="502.52694610778445" y="304" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">6.03:1</text>
+<text x="170" y="334" font-size="13.5" fill="#1e293b" text-anchor="end" font-weight="400">25T / 55T</text>
+<rect x="182" y="318" width="294.562874251497" height="22" rx="3" fill="#93c5fd" stroke="none" stroke-width="0"/>
+<text x="486.562874251497" y="334" font-size="13.5" fill="#1e293b" text-anchor="start" font-weight="400">5.72:1</text>
+<text x="24" y="386" font-size="12.5" fill="#475569" text-anchor="start" font-weight="400">From Tamiya manuals. 58T and 55T spurs come in set 53665. Full ball bearings are needed for anything but 19T.</text>
+</svg>
